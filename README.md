@@ -1,3 +1,15 @@
+# BookSmart · Biblioteca
+
+Aplicação desktop de estudo que organiza livros, usuários e empréstimos de uma biblioteca. A interface permite percorrer o cadastro e consultar o acervo em telas separadas.
+
+## O que demonstrar
+
+Abra o projeto no NetBeans, execute a aplicação e teste o percurso do cadastro de um livro ao registro de empréstimo.
+
+**Tecnologias** · Java, Swing e NetBeans/Ant
+
+## Guia do projeto
+
 BookSmart – Sistema de Gerenciamento de Biblioteca
 Status do Projeto
 
